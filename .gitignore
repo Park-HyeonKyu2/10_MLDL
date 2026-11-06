@@ -1,2 +1,7 @@
 venv
 data/shape
+data/alien_vs_predator
+best_alien_predator_alexnet.pth
+outputs/alexnet_cifar10_best.pth
+data/cifar-10-python.tar.gz
+data/cifar-10-batches-py
